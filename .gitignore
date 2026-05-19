@@ -1,0 +1,5 @@
+guidelines/
+node_modules/
+README.md
+pnpm-workspace.yaml
+ATTRIBUTIONS.md
