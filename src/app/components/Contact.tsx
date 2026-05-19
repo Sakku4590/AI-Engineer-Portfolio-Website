@@ -149,8 +149,8 @@ export function Contact() {
                 {[
                   { icon: Mail, label: "saklinemustaque3@gmail.com", href: "mailto:saklinemustaque3@gmail.com", color: "from-red-400 to-pink-400" },
                   { icon: Phone, label: "9800245764", href: "tel:9800245764", color: "from-green-400 to-blue-400" },
-                  { icon: Github, label: "GitHub Profile", href: "https://github.com/Tanaya12-da", color: "from-gray-400 to-gray-600" },
-                  { icon: Linkedin, label: "LinkedIn Profile", href: "https://www.linkedin.com/in/tanayahingwe/", color: "from-blue-400 to-blue-600" }
+                  { icon: Github, label: "GitHub Profile", href: "https://github.com/Sakku4590", color: "from-gray-400 to-gray-600" },
+                  { icon: Linkedin, label: "LinkedIn Profile", href: "https://www.linkedin.com/in/sakku4590/", color: "from-blue-400 to-blue-600" }
                 ].map((social, index) => (
                   <motion.a
                     key={social.label}
